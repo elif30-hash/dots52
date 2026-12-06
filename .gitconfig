@@ -1,0 +1,6 @@
+[user]
+	name = Elif Bianchi
+	email = elif30-hash@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
